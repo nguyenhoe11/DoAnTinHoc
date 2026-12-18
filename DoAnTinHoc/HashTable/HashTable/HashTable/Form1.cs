@@ -11,16 +11,35 @@ using System.Windows.Forms;
 namespace HashTable
 {
     public partial class Form1 : Form
-    {
-        hashTable bangBam = new hashTable();
-        public Form1()
+         {
+                hashTable bangBam = new hashTable();
+                public Form1()
         {
             InitializeComponent();
-            bangBam.DocFile(@"C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\student.txt");
+            try
+            {
+                string thuMuc = TimThuMucDuLieu("student.txt");
+                bangBam.DocFile(Path.Combine(thuMuc, "student.txt"));
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Không đọc được file student.txt:\n" + ex.Message,
+                    "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
-        
 
-       
+        private static string TimThuMucDuLieu(string tenFile)
+        {
+            DirectoryInfo thuMuc = new DirectoryInfo(AppDomain.CurrentDomain.BaseDirectory);
+            while (thuMuc != null)
+            {
+                if (File.Exists(Path.Combine(thuMuc.FullName, tenFile)))
+                    return thuMuc.FullName;
+                thuMuc = thuMuc.Parent;
+            }
+            return AppDomain.CurrentDomain.BaseDirectory;
+        }
+
         private void Form1_Load(object sender, EventArgs e)
         {
 
