@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
@@ -26,7 +26,9 @@ namespace GiaoHangTrongCacThanhPho
         private float lechY;
         private const float BanKinhNode = 20;
 
-       private static string TimThuMucDuLieu()
+        private string thuMucDuLieu = TimThuMucDuLieu();
+
+        private static string TimThuMucDuLieu()
         {
             DirectoryInfo thuMuc = new DirectoryInfo(AppDomain.CurrentDomain.BaseDirectory);
             while (thuMuc != null)
@@ -93,7 +95,7 @@ namespace GiaoHangTrongCacThanhPho
             cboThanhPhoCuoi.SelectedIndexChanged +=
                 ChonThanhPhoDuong_SelectedIndexChanged;
 
-         
+            //  *** Giảm nhấp nháy khi kéo thành phố.
             PropertyInfo thuocTinh = typeof(Panel).GetProperty(
                 "DoubleBuffered",
                 BindingFlags.Instance | BindingFlags.NonPublic
@@ -102,7 +104,7 @@ namespace GiaoHangTrongCacThanhPho
             if (thuocTinh != null)
                 thuocTinh.SetValue(pnlBanDo, true, null);
 
-           
+            // Gỡ rồi nối lại để tránh vẽ hai lần.
             pnlBanDo.Paint -= pnlBanDo_Paint;
             pnlBanDo.Paint += pnlBanDo_Paint;
 
@@ -117,13 +119,13 @@ namespace GiaoHangTrongCacThanhPho
                 pnlBanDo.Invalidate();
             };
             try
-            {
+            {// Đọc thành phố
                 ds.DocFile(Path.Combine(
                     thuMucDuLieu, "ThongTinThanhPho.txt"));
-                
+                //Đọc vị trí
                 ds.DocViTri(Path.Combine(
                     thuMucDuLieu, "ViTri.txt"));
-            
+                //Đọc khoảng cách
                 dsKhoangCach.DocFile(
                     Path.Combine(thuMucDuLieu, "KhoangCach.txt"),
                     ds
@@ -400,15 +402,15 @@ namespace GiaoHangTrongCacThanhPho
                 return;
             }
             long tongKm;
-            duongDangChon = chucNang.TimDuongDaiNhat(
+            duongDangChon = chucNang.TimDuongNganNhat(
                 ds, dsKhoangCach, maDau, maCuoi, out tongKm
             );
             pnlBanDo.Invalidate();
-            //if (duongDangChon.Count == 0)
-            //{
-            //    MessageBox.Show("Không có đường đi giữa hai thành phố.");
-            //    return;
-            //}
+            if (duongDangChon.Count == 0)
+            {
+                MessageBox.Show("Không có đường đi giữa hai thành phố.");
+                return;
+            }
             List<string> tenThanhPho = new List<string>();
 
             foreach (string ma in duongDangChon)
