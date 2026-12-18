@@ -26,8 +26,17 @@ namespace GiaoHangTrongCacThanhPho
         private float lechY;
         private const float BanKinhNode = 20;
 
-        private string thuMucDuLieu =
-            @"C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho";
+       private static string TimThuMucDuLieu()
+        {
+            DirectoryInfo thuMuc = new DirectoryInfo(AppDomain.CurrentDomain.BaseDirectory);
+            while (thuMuc != null)
+            {
+                if (File.Exists(Path.Combine(thuMuc.FullName, "ThongTinThanhPho.txt")))
+                    return thuMuc.FullName;
+                thuMuc = thuMuc.Parent;
+            }
+            return AppDomain.CurrentDomain.BaseDirectory;
+        }
         private bool ThuocDuongDangChon(string a, string b)
         {
             for (int i = 0; i < duongDangChon.Count - 1; i++)
@@ -84,7 +93,7 @@ namespace GiaoHangTrongCacThanhPho
             cboThanhPhoCuoi.SelectedIndexChanged +=
                 ChonThanhPhoDuong_SelectedIndexChanged;
 
-            //  *** Giảm nhấp nháy khi kéo thành phố.
+         
             PropertyInfo thuocTinh = typeof(Panel).GetProperty(
                 "DoubleBuffered",
                 BindingFlags.Instance | BindingFlags.NonPublic
@@ -93,7 +102,7 @@ namespace GiaoHangTrongCacThanhPho
             if (thuocTinh != null)
                 thuocTinh.SetValue(pnlBanDo, true, null);
 
-            // Gỡ rồi nối lại để tránh vẽ hai lần.
+           
             pnlBanDo.Paint -= pnlBanDo_Paint;
             pnlBanDo.Paint += pnlBanDo_Paint;
 
@@ -108,13 +117,13 @@ namespace GiaoHangTrongCacThanhPho
                 pnlBanDo.Invalidate();
             };
             try
-            {// Đọc thành phố
+            {
                 ds.DocFile(Path.Combine(
                     thuMucDuLieu, "ThongTinThanhPho.txt"));
-                //Đọc vị trí
+                
                 ds.DocViTri(Path.Combine(
                     thuMucDuLieu, "ViTri.txt"));
-                //Đọc khoảng cách
+            
                 dsKhoangCach.DocFile(
                     Path.Combine(thuMucDuLieu, "KhoangCach.txt"),
                     ds
