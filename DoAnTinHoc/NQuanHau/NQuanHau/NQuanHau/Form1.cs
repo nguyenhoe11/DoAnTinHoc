@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -29,11 +29,21 @@ namespace NQuanHau
         private int buocHienTai = 0;
         private int soLanGoBo = 0;
 
-        private const int LeBanCo = 28; 
+        private const int LeBanCo = 28;
 
-        private string thuMucDuLieu =
-            @"C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau";
+        private string thuMucDuLieu = TimThuMucDuLieu("N.txt");
 
+        private static string TimThuMucDuLieu(string tenFile)
+        {
+            DirectoryInfo thuMuc = new DirectoryInfo(AppDomain.CurrentDomain.BaseDirectory);
+            while (thuMuc != null)
+            {
+                if (File.Exists(Path.Combine(thuMuc.FullName, tenFile)))
+                    return thuMuc.FullName;
+                thuMuc = thuMuc.Parent;
+            }
+            return AppDomain.CurrentDomain.BaseDirectory;
+        }
         public Form1()
         {
             InitializeComponent();
