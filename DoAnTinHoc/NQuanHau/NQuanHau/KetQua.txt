@@ -1,0 +1,4 @@
+﻿N = 3
+Số nghiệm: 0
+Số lần quay lui: 5
+Mỗi nghiệm ghi cột đặt hậu ở hàng 1, 2, ..., N

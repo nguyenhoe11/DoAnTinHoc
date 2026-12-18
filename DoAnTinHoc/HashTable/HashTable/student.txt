@@ -1,0 +1,20 @@
+001,Nguyễn Văn A,10
+002,Lò Thị Đen,9
+003,Nguyễn Điên,6
+004,Trần Khùng,8
+005,Hứa Thị Hẹn,10
+006,Lê Văn Bình,7
+007,Phạm Thị Lan,9
+008,Hoàng Minh Tuấn,8
+009,Võ Thị Mai,6
+010,Đặng Quốc Bảo,10
+011,Bùi Thanh Tùng,5
+012,Đỗ Ngọc Anh,9
+013,Ngô Văn Hùng,7
+014,Trịnh Thị Hương,8
+015,Phan Đức Long,6
+016,Mai Thị Linh,10
+017,Huỳnh Quốc Việt,7
+018,Cao Minh Khang,9
+019,Lý Thanh Hà,8
+020,Tạ Văn Phúc,5

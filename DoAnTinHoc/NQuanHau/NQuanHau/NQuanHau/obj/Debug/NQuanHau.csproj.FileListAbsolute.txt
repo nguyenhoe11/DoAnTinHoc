@@ -1,0 +1,10 @@
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\obj\Debug\NQuanHau.csproj.AssemblyReference.cache
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\obj\Debug\NQuanHau.Form1.resources
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\obj\Debug\NQuanHau.Properties.Resources.resources
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\obj\Debug\NQuanHau.csproj.GenerateResource.cache
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\obj\Debug\NQuanHau.csproj.CoreCompileInputs.cache
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\bin\Debug\NQuanHau.exe.config
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\bin\Debug\NQuanHau.exe
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\bin\Debug\NQuanHau.pdb
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\obj\Debug\NQuanHau.exe
+C:\New folder\Do_AN_TIN_Hoc\NQuanHau\NQuanHau\NQuanHau\obj\Debug\NQuanHau.pdb

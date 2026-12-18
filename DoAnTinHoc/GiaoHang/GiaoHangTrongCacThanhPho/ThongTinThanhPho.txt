@@ -1,0 +1,11 @@
+﻿001,Hồ Chí Minh
+002,Hà Nội
+003,Đà Nẵng
+004,Buôn Ma Thuột
+005,Nha Trang
+006,Đà Lạt
+007,Cần Thơ
+008,Huế
+009,Ninh Bình
+010,Pleiku
+011,TP Vinh

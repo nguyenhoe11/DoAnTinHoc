@@ -1,0 +1,10 @@
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\bin\Debug\GiaoHangTrongCacThanhPho.exe.config
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\bin\Debug\GiaoHangTrongCacThanhPho.exe
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\bin\Debug\GiaoHangTrongCacThanhPho.pdb
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\obj\Debug\GiaoHangTrongCacThanhPho.csproj.AssemblyReference.cache
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\obj\Debug\GiaoHangTrongCacThanhPho.Properties.Resources.resources
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\obj\Debug\GiaoHangTrongCacThanhPho.csproj.GenerateResource.cache
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\obj\Debug\GiaoHangTrongCacThanhPho.csproj.CoreCompileInputs.cache
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\obj\Debug\GiaoHangTrongCacThanhPho.exe
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\obj\Debug\GiaoHangTrongCacThanhPho.pdb
+C:\New folder\Do_AN_TIN_Hoc\GiaoHang\GiaoHangTrongCacThanhPho\GiaoHangTrongCacThanhPho\obj\Debug\GiaoHangTrongCacThanhPho.Form1.resources

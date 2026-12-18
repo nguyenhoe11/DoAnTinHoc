@@ -1,0 +1,10 @@
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\bin\Debug\HashTable.exe.config
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\bin\Debug\HashTable.exe
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\bin\Debug\HashTable.pdb
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\obj\Debug\HashTable.csproj.AssemblyReference.cache
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\obj\Debug\HashTable.Form1.resources
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\obj\Debug\HashTable.Properties.Resources.resources
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\obj\Debug\HashTable.csproj.GenerateResource.cache
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\obj\Debug\HashTable.csproj.CoreCompileInputs.cache
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\obj\Debug\HashTable.exe
+C:\New folder\Do_AN_TIN_Hoc\HashTable\HashTable\HashTable\obj\Debug\HashTable.pdb
